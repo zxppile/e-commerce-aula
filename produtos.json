@@ -1,0 +1,18 @@
+[
+    {
+      "nome": "Caneca Star Wars",
+      "preco": 29.90,
+      "descricao": "Caneca temática para fãs da saga."
+    },
+    {
+      "nome": "Caderno Marvel",
+      "preco": 19.90,
+      "descricao": "Caderno com capa dos Vingadores."
+    },
+    {
+      "nome": "Chaveiro Harry Potter",
+      "preco": 9.90,
+      "descricao": "Chaveiro com brasão de Hogwarts."
+    }
+  ]
+  
